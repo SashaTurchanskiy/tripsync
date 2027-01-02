@@ -1,0 +1,3 @@
+ALTER TABLE activities
+    MODIFY COLUMN start_time TIME NOT NULL,
+    MODIFY COLUMN end_time TIME NOT NULL;
